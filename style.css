@@ -75,12 +75,15 @@ footer { border-top:1px solid var(--rule); padding:14px 0 50px; color:var(--mute
 .ptable th, .ptable td { border:1px solid var(--rule); padding:7px 10px; text-align:left; vertical-align:top; }
 .ptable thead th { background:var(--side); color:var(--accent); }
 .ptable tbody tr:nth-child(even) { background:#faf8f1; }
-.ptable .st-ongoing { color:#0b6b2e; font-weight:bold; white-space:nowrap; }
-.ptable .st-done { color:var(--muted); white-space:nowrap; }
+.ptable .st-ongoing, .ptable .st-done { font-weight:bold; white-space:nowrap; }
+.ptable .st-ongoing { color:#a04c10; }
+.ptable .st-done { color:#0b6b2e; }
+.completion-year { font-weight:normal; }
 @media (max-width:600px) {
     .ptable { font-size:13px; }
     .ptable th, .ptable td { padding:5px 6px; }
     .student-table td:first-child { overflow-wrap:anywhere; }
+    .student-table .completion-year { display:block; }
 }
 
 .pubyear { font-size:18px; color:var(--accent); font-weight:bold; margin:1.4rem 0 .3rem; border-bottom:1px dotted var(--rule); padding-bottom:3px; }
